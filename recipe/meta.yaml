@@ -1,4 +1,4 @@
-{% set version = "1.9.5" %}
+{% set version = "1.9.6" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/panel/panel-{{ version }}.tar.gz
-  sha256: ea6bb788fae26268c8a6d512fd07e0063c33a40438139fcfe40b55e33734ca23
+  sha256: 0756e45ec6fde2786fccb02cd57c059a23cdbdd2735310d3488ca33bb74c8dad
 
 build:
   number: 0
