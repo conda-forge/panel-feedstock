@@ -62,7 +62,7 @@ outputs:
 
   - name: panel
     build:
-      number: 0
+      number: 1
       noarch: python
     requirements:
       host:
@@ -70,7 +70,7 @@ outputs:
       run:
         - python >={{ python_min }}
         - {{ pin_subpackage('panel-core', exact=True) }}
-        - panel-material-ui >=0.16.6,<0.18
+        - panel-material-ui >=0.16.6,<0.19
     test:
       imports:
         - panel
